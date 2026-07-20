@@ -1,0 +1,504 @@
+/* Core Layout Structure Elements */
+.main-layout {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+}
+
+.sidebar {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    padding: 20px 15px 20px 15px;
+    -fx-padding: 20 15 20 15;
+    border-color: #45a29e;
+    -fx-border-color: #45a29e;
+    border-width: 0px 1px 0px 0px;
+    -fx-border-width: 0 1 0 0;
+}
+
+.sidebar-title {
+    font-size: 19px;
+    -fx-font-size: 19px;
+    font-weight: bold;
+    -fx-font-weight: bold;
+    color: #66fcf1;
+    -fx-text-fill: #66fcf1;
+    padding: 0px 0px 15px 5px;
+    -fx-padding: 0 0 15 5;
+}
+
+/* Accordion Controls */
+.accordion .titled-pane {
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+}
+.accordion .titled-pane > .title {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+    -fx-background-insets: 0;
+    padding: 10px;
+    -fx-padding: 10;
+    border-color: #1f2833;
+    -fx-border-color: #1f2833;
+    border-width: 0px 0px 1px 0px;
+    -fx-border-width: 0 0 1 0;
+}
+.accordion .titled-pane > .content {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Sidebar Custom Actions */
+.sidebar-btn {
+    background-color: transparent;
+    -fx-background-color: transparent;
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+    -fx-alignment: CENTER_LEFT; /* Fixed from SIDE_LEFT */
+    padding: 8px 12px 8px 12px;
+    -fx-padding: 8 12 8 12;
+    font-size: 13px;
+    -fx-font-size: 13px;
+    cursor: pointer;
+    -fx-cursor: hand;
+}
+.sidebar-btn:hover {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+    color: #0b0c10;
+    -fx-text-fill: #0b0c10;
+    border-radius: 4px;
+    -fx-background-radius: 4;
+    font-weight: bold;
+    -fx-font-weight: bold;
+}
+
+/* Content Panel Wrapper Containers */
+.content-area {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+    padding: 30px;
+    -fx-padding: 30;
+}
+
+.view-container {
+    padding: 5px;
+    -fx-padding: 5;
+}
+
+.view-header {
+    font-size: 22px;
+    -fx-font-size: 22px;
+    font-weight: bold;
+    -fx-font-weight: bold;
+    color: #66fcf1;
+    -fx-text-fill: #66fcf1;
+    padding: 0px 0px 10px 0px;
+    -fx-padding: 0 0 10 0;
+}
+
+/* Forms Fields Controls Styling */
+.label {
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+}
+
+.text-field {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: #45a29e;
+    -fx-border-color: #45a29e;
+    border-radius: 5px;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    padding: 8px 12px 8px 12px;
+    -fx-padding: 8 12 8 12;
+    color: #ffffff;
+    -fx-text-fill: #ffffff;
+    width: 320px;
+    -fx-pref-width: 320;
+}
+.text-field:focused {
+    border-color: #66fcf1;
+    -fx-border-color: #66fcf1;
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+}
+
+.combo-box {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: #45a29e;
+    -fx-border-color: #45a29e;
+    border-radius: 5px;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    padding: 4px;
+    -fx-padding: 4;
+    width: 320px;
+    -fx-pref-width: 320;
+}
+.combo-box .label {
+    color: #ffffff;
+    -fx-text-fill: #ffffff;
+}
+.combo-box .list-cell {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    color: #ffffff;
+    -fx-text-fill: #ffffff;
+}
+.combo-box .list-cell:hover {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+    color: #0b0c10;
+    -fx-text-fill: #0b0c10;
+}
+
+/* Dynamic Content Custom Scroll Area */
+.form-scroll-pane {
+    background: transparent;
+    background-color: transparent;
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    border-color: transparent;
+    -fx-border-color: transparent;
+    padding: 0px 10px 0px 0px;
+    -fx-padding: 0 10 0 0;
+}
+.form-scroll-pane .viewport {
+    background-color: transparent;
+    -fx-background-color: transparent;
+}
+/* Scrollbar custom structural sizing */
+.form-scroll-pane .scroll-bar:vertical {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+}
+.form-scroll-pane .scroll-bar:vertical .thumb {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+    border-radius: 4px;
+    -fx-background-radius: 4;
+}
+
+/* Tab Management Overrides */
+.tab-pane {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+}
+
+.tab-pane .tab-header-area {
+    padding: 0px 0px 10px 0px;
+    -fx-padding: 0 0 10 0;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+    border-color: #1f2833;
+    -fx-border-color: #1f2833;
+    border-width: 0px 0px 1px 0px;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    -fx-background-insets: 0 4 0 0;
+    border-radius: 6px 6px 0px 0px;
+    -fx-background-radius: 6 6 0 0;
+    padding: 10px 20px 10px 20px;
+    -fx-padding: 10 20 10 20;
+    cursor: pointer;
+    -fx-cursor: hand;
+}
+
+.tab:hover {
+    background-color: #2e3c4e;
+    -fx-background-color: #2e3c4e;
+}
+
+.tab:selected {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+    border-color: #66fcf1 #45a29e transparent #45a29e;
+    -fx-border-color: #66fcf1 #45a29e transparent #45a29e;
+    border-width: 2px 1px 0px 1px;
+    -fx-border-width: 2 1 0 1;
+    border-radius: 6px 6px 0px 0px;
+    -fx-border-radius: 6 6 0 0;
+}
+
+/* Precise Target for Tab Labels to fix broken text colors */
+.tab .tab-label {
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+    font-size: 14px;
+    -fx-font-size: 14px;
+    font-weight: bold;
+    -fx-font-weight: bold;
+}
+
+.tab:selected .tab-label {
+    color: #66fcf1;
+    -fx-text-fill: #66fcf1;
+}
+
+.tab:hover .tab-label {
+    color: #ffffff;
+    -fx-text-fill: #ffffff;
+}
+
+/* Data List Rows Views Metrics */
+.list-view {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: #45a29e;
+    -fx-border-color: #45a29e;
+    border-radius: 6px;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+.list-cell {
+    padding: 12px;
+    -fx-padding: 12;
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: #12131c;
+    -fx-border-color: #12131c;
+    border-width: 0px 0px 1px 0px;
+    -fx-border-width: 0 0 1 0;
+}
+.list-cell:filled:selected {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+    color: #0b0c10;
+    -fx-text-fill: #0b0c10;
+}
+
+/* Global Actions Platform Button */
+.action-btn {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+    color: #0b0c10;
+    -fx-text-fill: #0b0c10;
+    font-weight: bold;
+    -fx-font-weight: bold;
+    padding: 12px 30px 12px 30px;
+    -fx-padding: 12 30 12 30;
+    border-radius: 6px;
+    -fx-background-radius: 6;
+    cursor: pointer;
+    -fx-cursor: hand;
+}
+.action-btn:hover {
+    background-color: #66fcf1;
+    -fx-background-color: #66fcf1;
+    -fx-effect: dropshadow(three-pass-box, rgba(102,252,241,0.4), 10, 0, 0, 0);
+}
+
+/* TableView Advanced Overrides */
+.table-view {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: #45a29e;
+    -fx-border-color: #45a29e;
+    border-radius: 6px;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    padding: 0px;
+    -fx-padding: 0;
+}
+
+/* Header Columns Blocks */
+.table-view .column-header-background {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+    padding: 0px 0px 1px 0px;
+    -fx-padding: 0 0 1 0;
+}
+
+.table-view .column-header {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+    border-color: #12131c;
+    -fx-border-color: #12131c;
+    border-width: 0px 1px 1px 0px;
+    -fx-border-width: 0 1 1 0;
+    padding: 10px;
+    -fx-padding: 10;
+}
+
+.table-view .column-header .label {
+    color: #66fcf1;
+    -fx-text-fill: #66fcf1;
+    font-weight: bold;
+    -fx-font-weight: bold;
+    font-size: 13px;
+    -fx-font-size: 13px;
+}
+
+/* Individual Data Cells */
+.table-row-cell {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    border-color: #12131c;
+    -fx-border-color: #12131c;
+    border-width: 0px 0px 1px 0px;
+    -fx-border-width: 0 0 1 0;
+}
+.table-row-cell:odd {
+    background-color: #19202a;
+    -fx-background-color: #19202a;
+}
+
+.table-cell {
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+    padding: 10px;
+    -fx-padding: 10;
+    font-size: 13px;
+    -fx-font-size: 13px;
+}
+
+/* Active Row Highlights */
+/* ==========================================
+   ADVANCED TABLE VIEW DARK THEME OVERRIDES
+   ========================================== */
+
+.table-view {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+    border-color: #45a29e;
+    -fx-border-color: #45a29e;
+    border-width: 1px;
+    -fx-border-width: 1;
+    border-radius: 6px;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    padding: 0px;
+    -fx-padding: 0;
+}
+
+/* 1. Header Columns Container Fixes */
+.table-view .column-header-background {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+    -fx-background-insets: 0;
+    padding: 0px;
+    -fx-padding: 0;
+}
+
+/* Fixes the white empty gap corner block on the top right header edge */
+.table-view .column-header-background .filler {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+}
+
+/* 2. Individual Column Headers Styling */
+.table-view .column-header {
+    background-color: #0b0c10;
+    -fx-background-color: #0b0c10;
+    border-color: #12131c;
+    -fx-border-color: #12131c;
+    border-width: 0px 1px 1px 0px;
+    -fx-border-width: 0 1 1 0;
+    padding: 12px;
+    -fx-padding: 12;
+}
+
+.table-view .column-header .label {
+    color: #66fcf1;
+    -fx-text-fill: #66fcf1;
+    font-weight: bold;
+    -fx-font-weight: bold;
+    font-size: 13px;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* 3. Row Structure and Alternating Color Streams */
+.table-row-cell {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+    -fx-background-insets: 0, 0 0 1 0;
+    padding: 0px;
+    -fx-padding: 0;
+}
+
+/* Subtle dark alternation row layout */
+.table-row-cell:odd {
+    background-color: #19202a;
+    -fx-background-color: #19202a;
+}
+
+/* Eliminates empty white rows showing up under your data */
+.table-row-cell:empty {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+    border-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* 4. Cells Text Styling and Internal Grid Borders */
+.table-cell {
+    color: #c5c6c7;
+    -fx-text-fill: #c5c6c7;
+    padding: 12px 10px 12px 10px;
+    -fx-padding: 12 10 12 10;
+    font-size: 13px;
+    -fx-font-size: 13px;
+    border-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* 5. Highlight Mechanics */
+.table-row-cell:filled:selected {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    color: #0b0c10;
+    -fx-text-fill: #0b0c10;
+    font-weight: bold;
+    -fx-font-weight: bold;
+}
+
+/* 6. Placeholder View Fixing */
+.table-view .placeholder {
+    background-color: #1f2833;
+    -fx-background-color: #1f2833;
+}
+
+/* 7. Scrollbar Tracks Alignment Fixes */
+.table-view .virtual-flow {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+}
+
+.table-view .scroll-bar:vertical,
+.table-view .scroll-bar:horizontal {
+    background-color: #12131c;
+    -fx-background-color: #12131c;
+}
+
+.table-view .scroll-bar .thumb {
+    background-color: #45a29e;
+    -fx-background-color: #45a29e;
+    border-radius: 4px;
+    -fx-background-radius: 4;
+}
+
+.table-view .scroll-bar .increment-button,
+.table-view .scroll-bar .decrement-button {
+    background-color: transparent;
+    -fx-background-color: transparent;
+    padding: 0px;
+    -fx-padding: 0;
+}
+
